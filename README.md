@@ -30,7 +30,8 @@ O objetivo deste desafio é **criar, configurar e documentar uma instância EC2 
 ## 📸 Captura de Tela
 
 ### Instância EC2 criada com sucesso
-![EC2 Dio em execução](![EC2 Dio em execução](image1519.jpeg))
+![image](https://github.com/user-attachments/assets/2cfe0936-c0ad-4f2a-b5e0-b31bd213ac65)
+
 
 ---
 
